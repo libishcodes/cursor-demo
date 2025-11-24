@@ -3,151 +3,208 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Libish Kalathil Balachandran | Portfolio</title>
+    <title>Maham | Mission Systems Leader</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="theme-toggle">
+      <input
+        type="checkbox"
+        id="theme-switch"
+        class="theme-toggle__input"
+        aria-label="Toggle dark mode"
+      />
+      <label for="theme-switch" class="theme-toggle__label">
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"
+          >☀️</span
+        >
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"
+          >🌙</span
+        >
+        <span class="theme-toggle__thumb" aria-hidden="true"></span>
+        <span class="theme-toggle__text">Light / Dark</span>
+      </label>
+    </div>
     <header class="hero">
-      <div class="hero__content">
-        <p class="hero__greeting">Hello, I'm</p>
-        <h1>Libish Kalathil Balachandran</h1>
+      <section class="hero__content">
+        <p class="hero__greeting">Mission Systems · Modeling & Simulation</p>
+        <h1>Libish Balachandran</h1>
         <p class="hero__subtitle">
-          Senior aerospace and defense leader specializing in mission systems,
-          modeling & simulation, and strategic acquisition advisory.
+          Senior aerospace and defense specialist guiding high-stakes
+          acquisition decisions with data-driven modeling, simulation, and
+          program leadership.
         </p>
         <div class="hero__meta">
           <span>Abu Dhabi, UAE</span>
           <span>libish@gmail.com</span>
-          <span>+971 (0)50 524 0563</span>
+          <span>+971 50 524 0563</span>
         </div>
         <div class="hero__actions">
-          <button id="cta-button" class="btn primary">See Latest Update</button>
-          <a href="libish_rezi_resume.pdf" class="btn secondary" download>
-            Download Résumé
-          </a>
+          <button class="btn primary" id="cta-button">Show Latest Mission</button>
+          <a
+            class="btn secondary"
+            href="https://www.linkedin.com/in/libishbalachandran"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn Profile</a
+          >
         </div>
-        <p id="cta-message" class="hero__message" aria-live="polite"></p>
-      </div>
-      <div class="hero__image">
-        <img src="libish.jpeg" alt="Portrait of Libish Kalathil Balachandran" />
-      </div>
+        <div class="hero__message" id="cta-message"></div>
+      </section>
+      <figure class="hero__image">
+        <img src="libish.jpeg" alt="Portrait of Libish Balachandran" />
+      </figure>
     </header>
 
     <main>
-      <section class="section" id="about">
+      <section class="section about">
         <div class="section__header">
-          <h2>Mission Focus</h2>
+          <h2>About Libish</h2>
           <p>
-            Guiding high-stakes defense and space investments through data-driven
-            modeling, simulation, and cross-functional leadership.
+            Two decades of experience across mission systems, aerospace
+            modeling, and executive leadership spanning the UAE, India, and
+            Europe.
           </p>
         </div>
         <div class="about__grid">
           <article>
             <h3>What I Do</h3>
-            <p>
-              Enable informed defense and space acquisition decisions at the
-              Tawazun Council by leading multidisciplinary teams, crafting
-              mission-level models, and translating complex analytics into clear
-              executive insights.
-            </p>
-          </article>
-          <article>
-            <h3>Core Strengths</h3>
             <ul>
-              <li>Mission systems modeling & simulation</li>
-              <li>Defense & space acquisition advisory</li>
-              <li>Technical program leadership</li>
-              <li>Business development & partnerships</li>
+              <li>
+                Lead multi-domain acquisition analysis for missiles, aircraft,
+                radars, naval vessels, and satellites.
+              </li>
+              <li>
+                Direct multidisciplinary teams to translate simulation insights
+                into procurement outcomes.
+              </li>
+              <li>
+                Blend mission engineering with strategic business development for
+                national defense initiatives.
+              </li>
             </ul>
           </article>
           <article>
             <h3>Toolbox</h3>
             <p>
-              STK, Matlab, VRForces, Unity 3D, Command PE, Python, C#, Ansys
-              (Fluent, Mechanical, AQWA), TensorFlow, ModelCenter, and bespoke
-              MDO frameworks.
+              STK, Matlab, VRForces, Unity 3D, Ansys (Fluent, Mechanical, AQWA),
+              Command PE, C#, Python, TensorFlow, Cesium, ModelCenter.
+            </p>
+          </article>
+          <article>
+            <h3>Leadership Highlights</h3>
+            <p>
+              Former India Country Head for AGI (Ansys) with end-to-end
+              responsibility across sales, channel management, and technical
+              delivery—bolstered by executive education from Wharton, Oxford,
+              ISB, and IIM Bangalore.
             </p>
           </article>
         </div>
       </section>
 
-      <section class="section" id="featured-work">
+      <section class="section">
         <div class="section__header">
           <h2>Featured Work</h2>
-          <p>Engagements that highlight the breadth of mission-critical impact.</p>
+          <p>Selected programs showcasing strategy, systems thinking, and delivery excellence.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <h3>Tawazun Council Mission Systems</h3>
+            <figure class="card__media">
+              <img
+                src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
+                alt="Data visualization screens representing mission readiness"
+              />
+            </figure>
+            <h3>Mission Readiness Twin</h3>
             <p>
-              Directed simulation-driven assessments across missiles, aircraft,
-              satellites, and air defense assets to steer cost-efficient
-              procurements aligned with UAE national security objectives.
+              Built a simulation-backed decision framework at Tawazun Council to
+              evaluate complex defense portfolios, aligning missile, air,
+              maritime, and space assets with budget and readiness targets.
             </p>
-            <span class="card__tag">2022 – Present</span>
+            <span class="card__tag">Tawazun Council · 2022–Present</span>
           </article>
           <article class="card">
-            <h3>AGI (Ansys) India Leadership</h3>
+            <figure class="card__media">
+              <img
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
+                alt="Satellite imagery depicting aerospace technology"
+              />
+            </figure>
+            <h3>AGI India Growth Engine</h3>
             <p>
-              Led country-level operations covering sales, channel management,
-              and advanced technical support, delivering double-digit growth and
-              enterprise adoption of mission modeling platforms.
+              Scaled AGI’s India operations—covering sales, marketing, technical
+              support, and channel partnerships—to unlock new defense and space
+              collaborations across DRDO labs, ISRO centers, and private primes.
             </p>
-            <span class="card__tag">2011 – 2022</span>
+            <span class="card__tag">AGI (Ansys) · 2011–2022</span>
           </article>
           <article class="card">
+            <figure class="card__media">
+              <img
+                src="https://images.unsplash.com/photo-1473186505569-9c61870c11f9?auto=format&fit=crop&w=800&q=80"
+                alt="Aircraft wind tunnel model illustrating conceptual design"
+              />
+            </figure>
             <h3>Airbus Conceptual Design Suite</h3>
             <p>
-              Built an object-oriented MDO environment deployed at Airbus Future
-              Projects Office, enabling rapid trade studies for next-generation
-              aircraft concepts under EU programs like VIVACE and CRESCENDO.
+              Delivered an object-oriented MDO tool adopted by Airbus Future
+              Projects Office, accelerating trade studies for next-gen aircraft
+              during large EU collaborations like VIVACE and CRESCENDO.
             </p>
-            <span class="card__tag">2008 – 2010</span>
+            <span class="card__tag">Cranfield University · 2008–2010</span>
           </article>
         </div>
       </section>
 
-      <section class="section" id="experience">
+      <section class="section">
         <div class="section__header">
-          <h2>Career Highlights</h2>
+          <h2>Career Timeline</h2>
+          <p>Key roles that shaped my mission systems perspective.</p>
         </div>
         <div class="timeline">
           <article class="timeline__item">
             <div>
-              <h3>Tawazun Council for Defence Enablement</h3>
-              <p class="timeline__role">Senior Specialist – Mission Systems</p>
+              <h3 class="timeline__role">Senior Specialist, Mission Systems</h3>
+              <p>Tawazun Council for Defence Enablement</p>
               <p>
-                Deliver end-to-end mission analyses and acquisition strategies
-                for missiles, aircraft, satellites, radars, and naval systems.
-                Lead multidisciplinary teams to translate simulation outputs into
-                executive-ready recommendations.
+                Steer high-value procurement reviews using advanced modeling and
+                simulation, ensuring capability fit for national security goals.
               </p>
             </div>
             <span class="timeline__date">2022 – Present</span>
           </article>
           <article class="timeline__item">
             <div>
-              <h3>Analytical Graphics Inc. (Ansys)</h3>
-              <p class="timeline__role">
-                Country Head – Aerospace & Defence, Sr. Systems Engineer
-              </p>
+              <h3 class="timeline__role">
+                Country Head, Aerospace & Defence / Sr. Systems Engineer
+              </h3>
+              <p>Analytical Graphics Inc. (AGI), an Ansys Company</p>
               <p>
-                Scaled India operations, drove customer success across defense
-                agencies, and orchestrated technical evangelism for STK and
-                allied mission design platforms.
+                Ran India operations, led enterprise deals, and mentored technical
+                teams supporting mission design and SSA programs.
               </p>
             </div>
             <span class="timeline__date">2011 – 2022</span>
           </article>
           <article class="timeline__item">
             <div>
-              <h3>Cranfield University & Airbus</h3>
-              <p class="timeline__role">Research Fellow</p>
+              <h3 class="timeline__role">Systems Developer</h3>
+              <p>Schlumberger</p>
               <p>
-                Managed EU research packages, presenting across European sites
-                and embedding advanced conceptual design tools for Airbus future
-                aircraft programs.
+                Automated regression for reservoir simulation, cutting release
+                cycles by 20% and scaling testing coverage.
+              </p>
+            </div>
+            <span class="timeline__date">2010 – 2011</span>
+          </article>
+          <article class="timeline__item">
+            <div>
+              <h3 class="timeline__role">Research Fellow (Airbus Programs)</h3>
+              <p>Cranfield University</p>
+              <p>
+                Led multidisciplinary EU research work packages and deployed MDO
+                toolchains for Airbus concept design teams across Europe.
               </p>
             </div>
             <span class="timeline__date">2008 – 2010</span>
@@ -155,27 +212,31 @@
         </div>
       </section>
 
-      <section class="section" id="credentials">
+      <section class="section">
         <div class="section__header">
-          <h2>Academic & Leadership Credentials</h2>
+          <h2>Credentials</h2>
+          <p>Academic foundations and leadership programs.</p>
         </div>
         <div class="credentials__grid">
           <article>
             <h3>PhD, Aerospace Engineering</h3>
-            <p>Cranfield University, UK – Computational Workflow Management.</p>
-          </article>
-          <article>
-            <h3>Leadership Programs</h3>
+            <p>Cranfield University, UK · 2007</p>
             <p>
-              Wharton Executive Education, Oxford Said, IIM Bangalore, ISB –
-              covering strategy, finance, and decision-making under uncertainty.
+              Research on computational workflow management for air-vehicle
+              conceptual design.
             </p>
           </article>
           <article>
-            <h3>Awards & Recognition</h3>
+            <h3>M.S. Computer Aided Design</h3>
+            <p>VIT, India · 2000</p>
+            <p>Gold medalist for outstanding postgraduate performance.</p>
+          </article>
+          <article>
+            <h3>Leadership & Certifications</h3>
             <p>
-              Chevening Rolls-Royce Scholar, VIT Distinguished Alumni, AIAA Best
-              Paper honors.
+              Wharton Leadership (2020), Oxford Chevening-Rolls Royce Scholar,
+              IIM Bangalore PPM, ISB Financial Accounting, IBM AI in Engineering
+              (in progress).
             </p>
           </article>
         </div>
@@ -183,13 +244,13 @@
     </main>
 
     <footer class="footer">
-      <p>© <span id="year"></span> Libish Kalathil Balachandran.</p>
-      <a href="https://www.linkedin.com/in/libishbalachandran" target="_blank"
-        >LinkedIn</a
-      >
+      <p>
+        © <span id="year"></span> Libish Balachandran · Inspired by mission
+        systems excellence.
+      </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
 
